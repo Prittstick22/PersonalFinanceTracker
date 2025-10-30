@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g0OmvHev14A=",
+  "success": true,
+  "projectFilePath": "E:\\Coding projects\\PersonalFinanceTracker\\Finance.Api\\Finance.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\devbh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\devbh\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
